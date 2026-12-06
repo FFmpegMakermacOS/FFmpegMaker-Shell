@@ -93,3 +93,6 @@ Downloads, sources, build tools, caches, temporary files, logs and compiled file
 Before any download or compilation starts, the script tests that it can detect a blocked write even when a child process ignores the failure. It repeats these checks during the build. A forbidden write or a failure in the monitoring stops the build. There is no option to bypass the protection.
 
 The RAM disk stays mounted when the build finishes or fails. Copy your files from `/Volumes/tempdisk/results` before ejecting it or restarting your Mac.
+
+It is possible that downloaded ffmpeg, ffplay or ffprobe file is in quarantine. To remove it from quarantine, you can do this in the Terminal:
+xattr -d com.apple.quarantine <path_to_file>
