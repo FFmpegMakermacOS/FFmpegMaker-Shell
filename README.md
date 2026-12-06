@@ -1,6 +1,7 @@
 FFmpeg Maker for macOS
 
 Build a static FFmpeg binary for macOS with the libraries you need. The script downloads the sources and builds everything on a RAM disk. Apple system libraries and frameworks remain dynamically linked.
+This script sets itself apart from all the others because it operates entirely within a sandboxed RAM disk. As a result no files outside the RAM disk are modified.
 
 The build scripts use POSIX `sh`. Each library has its own recipe and patches. Python handles dependency planning, archive checks and RAM disk verification. It also runs Meson for libraries that need it.
 
