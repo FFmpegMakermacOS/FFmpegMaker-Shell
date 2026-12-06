@@ -85,14 +85,14 @@ ARM64 builds enable x265 assembly by default. They use an ARMv8-A baseline with 
 - `--dry-run` shows the dependency order without downloading anything or creating a RAM disk.
 
 Everything builds on the RAM disk
-
 The script creates and verifies a RAM disk at `/Volumes/tempdisk`. It refuses to overwrite anything already mounted or stored at that path.
 
 Downloads, sources, build tools, caches, temporary files, logs and compiled files stay on that disk. Preflight checks run in a sandbox that blocks file writes. Formatting is limited to the verified RAM device. During the build, macOS blocks writes outside the RAM disk. `/dev/null` is the only writable exception.
 
 Before any download or compilation starts, the script tests that it can detect a blocked write even when a child process ignores the failure. It repeats these checks during the build. A forbidden write or a failure in the monitoring stops the build. There is no option to bypass the protection.
 
-The RAM disk stays mounted when the build finishes or fails. Copy your files from `/Volumes/tempdisk/results` before ejecting it or restarting your Mac.
+The RAM disk stays mounted when the build finishes or fails.
+Copy your files from `/Volumes/tempdisk/results` before ejecting it or restarting your Mac.
 
 It is possible that downloaded ffmpeg, ffplay or ffprobe file is in quarantine. To remove it from quarantine, you can do this in the Terminal:
 xattr -d com.apple.quarantine <path_to_file>
