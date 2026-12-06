@@ -1,0 +1,14 @@
+{
+  "id": "fribidi",
+  "name": "fribidi",
+  "version": "1.0.13",
+  "url": "https://github.com/fribidi/fribidi/releases/download/v1.0.13/fribidi-1.0.13.tar.xz",
+  "kind": "auto",
+  "deps": [],
+  "flag": "libfribidi",
+  "options": [],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "7fa16c80c81bd622f7b198d31356da139cc318a63fc7761217af4130903f54a2"
+}

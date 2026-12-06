@@ -1,0 +1,21 @@
+{
+  "id": "highway",
+  "name": "Highway",
+  "version": "1.2.0",
+  "url": "https://github.com/google/highway/archive/refs/tags/1.2.0.tar.gz",
+  "kind": "cmake",
+  "deps": [
+    "cmake"
+  ],
+  "flag": null,
+  "options": [
+    "-DHWY_ENABLE_TESTS=OFF",
+    "-DHWY_ENABLE_EXAMPLES=OFF",
+    "-DHWY_ENABLE_CONTRIB=OFF",
+    "-DHWY_FORCE_STATIC_LIBS=ON"
+  ],
+  "group": "Dependencies",
+  "subdir": "",
+  "default": false,
+  "sha256": "7e0be78b8318e8bdbf6fa545d2ecb4c90f947df03f7aadc42c1967f019e63343"
+}

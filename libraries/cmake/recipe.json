@@ -1,0 +1,14 @@
+{
+  "id": "cmake",
+  "name": "cmake",
+  "version": "3.29.0",
+  "url": "https://github.com/Kitware/CMake/releases/download/v3.29.0/cmake-3.29.0.tar.gz",
+  "kind": "bootstrap",
+  "deps": [],
+  "flag": null,
+  "options": [],
+  "group": "Build tools",
+  "subdir": "",
+  "default": true,
+  "sha256": "a0669630aae7baa4a8228048bf30b622f9e9fd8ee8cedb941754e9e38686c778"
+}

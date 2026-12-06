@@ -1,0 +1,16 @@
+{
+  "id": "autoconf",
+  "name": "autoconf",
+  "version": "2.72",
+  "url": "https://ftp.gnu.org/gnu/autoconf/autoconf-2.72.tar.xz",
+  "kind": "auto",
+  "deps": [
+    "m4"
+  ],
+  "flag": null,
+  "options": [],
+  "group": "Build tools",
+  "subdir": "",
+  "default": true,
+  "sha256": "ba885c1319578d6c94d46e9b0dceb4014caafe2490e437a0dbca3f270a223f5a"
+}

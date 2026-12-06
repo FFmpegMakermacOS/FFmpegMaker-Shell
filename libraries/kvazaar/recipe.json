@@ -1,0 +1,14 @@
+{
+  "id": "kvazaar",
+  "name": "kvazaar",
+  "version": "2.2.0",
+  "url": "https://github.com/ultravideo/kvazaar/releases/download/v2.2.0/kvazaar-2.2.0.tar.xz",
+  "kind": "auto",
+  "deps": [],
+  "flag": "libkvazaar",
+  "options": [],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "f8fb72184f10b2fac295452bd0d5936d4449ed849754d5d1f3e7035998983573"
+}

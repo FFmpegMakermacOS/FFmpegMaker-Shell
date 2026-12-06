@@ -1,0 +1,21 @@
+{
+  "id": "aom",
+  "name": "aom",
+  "version": "3.7.0",
+  "url": "https://storage.googleapis.com/aom-releases/libaom-3.7.0.tar.gz",
+  "kind": "cmake",
+  "deps": [
+    "cmake"
+  ],
+  "flag": "libaom",
+  "options": [
+    "-DENABLE_TESTS=OFF",
+    "-DENABLE_EXAMPLES=OFF",
+    "-DENABLE_TOOLS=OFF",
+    "-DAOM_TARGET_CPU=arm64"
+  ],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "d1773bb6f050b430af47741306ac37a6aa2fec7364cb0dc27e3b1454a138934f"
+}

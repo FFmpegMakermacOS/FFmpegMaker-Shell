@@ -1,0 +1,16 @@
+{
+  "id": "automake",
+  "name": "automake",
+  "version": "1.17",
+  "url": "https://ftp.gnu.org/gnu/automake/automake-1.17.tar.xz",
+  "kind": "auto",
+  "deps": [
+    "autoconf"
+  ],
+  "flag": null,
+  "options": [],
+  "group": "Build tools",
+  "subdir": "",
+  "default": true,
+  "sha256": "8920c1fc411e13b90bf704ef9db6f29d540e76d232cb3b2c9f4dc4cc599bd990"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "cereal",
+  "name": "cereal",
+  "version": "51cbda5f30e56c801c07fe3d3aba5d7fb9e6cca4",
+  "url": "https://github.com/USCiLab/cereal/archive/51cbda5f30e56c801c07fe3d3aba5d7fb9e6cca4.tar.gz",
+  "sha256": "26361b539fe50eee308b564faa2742166d2922a7ab0bd4870ac55708581228c8",
+  "kind": "source",
+  "deps": [],
+  "options": [],
+  "group": "Dependencies",
+  "flag": null,
+  "subdir": "",
+  "default": false
+}

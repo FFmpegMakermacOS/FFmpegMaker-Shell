@@ -1,0 +1,24 @@
+{
+  "id": "harfbuzz",
+  "name": "harfbuzz",
+  "version": "10.4.0",
+  "url": "https://github.com/harfbuzz/harfbuzz/releases/download/10.4.0/harfbuzz-10.4.0.tar.xz",
+  "kind": "meson",
+  "deps": [
+    "meson",
+    "freetype"
+  ],
+  "flag": "libharfbuzz",
+  "options": [
+    "-Dtests=disabled",
+    "-Ddocs=disabled",
+    "-Dglib=disabled",
+    "-Dgobject=disabled",
+    "-Dcairo=disabled",
+    "-Dicu=disabled"
+  ],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "480b6d25014169300669aa1fc39fb356c142d5028324ea52b3a27648b9beaad8"
+}

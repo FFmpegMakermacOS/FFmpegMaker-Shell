@@ -1,0 +1,14 @@
+{
+  "id": "libudfread",
+  "name": "libudfread",
+  "version": "1.1.2",
+  "url": "https://download.videolan.org/pub/videolan/libudfread/libudfread-1.1.2.tar.bz2",
+  "kind": "auto",
+  "deps": [],
+  "flag": null,
+  "options": [],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "d5946f19b27288ce0911eb11fe583c136767421220ece3bafc96245efd208915"
+}

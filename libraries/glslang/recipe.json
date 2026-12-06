@@ -1,0 +1,22 @@
+{
+  "id": "glslang",
+  "name": "glslang",
+  "version": "14.3.0",
+  "url": "https://github.com/KhronosGroup/glslang/archive/refs/tags/14.3.0.tar.gz",
+  "sha256": "be6339048e20280938d9cb399fcdd06e04f8654d43e170e8cce5a56c9a754284",
+  "kind": "cmake",
+  "deps": [
+    "cmake"
+  ],
+  "options": [
+    "-DENABLE_OPT=OFF",
+    "-DENABLE_GLSLANG_BINARIES=OFF",
+    "-DENABLE_HLSL=OFF",
+    "-DBUILD_TESTING=OFF",
+    "-DGLSLANG_TESTS=OFF"
+  ],
+  "group": "Dependencies",
+  "flag": null,
+  "subdir": "",
+  "default": false
+}

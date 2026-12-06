@@ -1,0 +1,16 @@
+{
+  "id": "ffmpeg",
+  "name": "ffmpeg",
+  "version": "8.0",
+  "url": "https://github.com/FFmpeg/FFmpeg/archive/refs/tags/n8.0.tar.gz",
+  "kind": "ffmpeg",
+  "deps": [
+    "pkg-config"
+  ],
+  "flag": null,
+  "options": [],
+  "group": "Core",
+  "subdir": "",
+  "default": true,
+  "sha256": "dd4030dbfdc34d9ff255a116bdd1caade42500ac2981efa27f8b151cc54c7b9e"
+}

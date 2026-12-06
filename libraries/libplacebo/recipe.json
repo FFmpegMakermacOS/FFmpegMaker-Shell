@@ -1,0 +1,38 @@
+{
+  "id": "libplacebo",
+  "name": "libplacebo (GPU scaling / HDR)",
+  "version": "7.351.0",
+  "url": "https://github.com/haasn/libplacebo/archive/refs/tags/v7.351.0.tar.gz",
+  "sha256": "716954501d9b76e6906fddda66febc5886493d0673dd265ec1e6e52f4e5cd7c6",
+  "kind": "meson",
+  "deps": [
+    "meson",
+    "MoltenVK",
+    "glslang",
+    "lcms2",
+    "jinja",
+    "markupsafe",
+    "fast_float"
+  ],
+  "options": [
+    "-Dvulkan=enabled",
+    "-Dvk-proc-addr=enabled",
+    "-Dglslang=enabled",
+    "-Dshaderc=disabled",
+    "-Dopengl=disabled",
+    "-Dd3d11=disabled",
+    "-Dlcms=enabled",
+    "-Dlibdovi=disabled",
+    "-Ddovi=enabled",
+    "-Ddemos=false",
+    "-Dtests=false",
+    "-Dbench=false",
+    "-Dunwind=disabled",
+    "-Dxxhash=disabled",
+    "-Dprefer_static=true"
+  ],
+  "group": "Libraries",
+  "flag": "libplacebo",
+  "subdir": "",
+  "default": false
+}

@@ -1,0 +1,35 @@
+FFmpeg Maker for macOS — modular shell edition
+Usage: sh ffmpeg-maker.sh [options]
+Keep src/ and libraries/ beside this launcher.
+  --list-libs                 List the 40 optional libraries
+  --libs ID,ID,...             Select libraries; default: all eligible libraries
+                              Also accepts all, default, or none
+  --enable-version3          Allow libraries requiring GPLv3 for the final binary
+                              Default: excluded, even with --libs all or explicit IDs
+                              GPLv3 build tools remain allowed
+  --no-<library>             Disable a library (see complete list below)
+  --arch arm64|x86_64          Output architecture (default: this Mac)
+  --ffmpeg latest|VERSION|daily  FFmpeg source (default: latest stable release)
+  --ffplay / --no-ffplay       Build player (default: on)
+  --ffprobe / --no-ffprobe     Build probe (default: on)
+  --extra-version TEXT        Optional version suffix; quote spaces in your shell
+  --x265-assembly              Enable portable x265 assembly (default: on for ARM)
+  --no-x265-assembly           Disable x265 assembly
+  --ffmpeg-lto                 Enable FFmpeg ThinLTO
+  --apple-silicon-profile      M1-baseline codec ThinLTO profile
+  --jobs N                    Parallel jobs, 1–64 (default: 8)
+  --ram-gb N                  RAM disk capacity, 4–64 GiB (default: 16)
+  --dry-run                   Print dependency order; no disk/build writes
+  --prepare-only              Create and stage RAM workspace, without compiling
+  --resume                    Resume this script's staged build, unchanged options
+  --help                      Show help
+
+Builds are sandboxed to /Volumes/tempdisk. Existing volumes are never replaced.
+Mandatory stop-on-denial tests must pass before any download or compilation.
+No automatic ejection. Copy results manually. No sudo, Homebrew, or SDK installs.
+Python 3 comes with Apple developer tools and is used by Meson and safety helpers.
+The build orchestration itself is POSIX sh, not the app's Python worker.
+
+Library choices (GPLv3-requiring libraries need --enable-version3):
+@@LIBRARY_HELP@@
+Disabling a dependency also disables its dependents; --no-sdl2 disables ffplay.

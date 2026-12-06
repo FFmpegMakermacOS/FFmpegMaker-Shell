@@ -1,0 +1,14 @@
+{
+  "id": "libogg",
+  "name": "libogg",
+  "version": "1.3.5",
+  "url": "https://downloads.xiph.org/releases/ogg/libogg-1.3.5.tar.xz",
+  "kind": "auto",
+  "deps": [],
+  "flag": null,
+  "options": [],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "c4d91be36fc8e54deae7575241e03f4211eb102afb3fc0775fbbc1b740016705"
+}

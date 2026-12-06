@@ -1,0 +1,21 @@
+{
+  "id": "fontconfig",
+  "name": "fontconfig",
+  "version": "2.16.0",
+  "url": "https://www.freedesktop.org/software/fontconfig/release/fontconfig-2.16.0.tar.xz",
+  "kind": "auto",
+  "deps": [
+    "freetype",
+    "libxml2"
+  ],
+  "flag": "fontconfig",
+  "options": [
+    "--enable-libxml2",
+    "--disable-docs",
+    "--disable-cache-build"
+  ],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "6a33dc555cc9ba8b10caf7695878ef134eeb36d0af366041f639b1da9b6ed220"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "gettext",
+  "name": "gettext",
+  "version": "0.21.1",
+  "url": "https://ftp.gnu.org/gnu/gettext/gettext-0.21.1.tar.xz",
+  "kind": "auto",
+  "deps": [],
+  "flag": null,
+  "options": [
+    "--disable-java",
+    "--disable-csharp",
+    "--without-emacs",
+    "--disable-libasprintf",
+    "--disable-openmp"
+  ],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "50dbc8f39797950aa2c98e939947c527e5ac9ebd2c1b99dd7b06ba33a6767ae6"
+}

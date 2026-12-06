@@ -1,0 +1,18 @@
+{
+  "id": "brotli",
+  "name": "Brotli",
+  "version": "1.1.0",
+  "url": "https://github.com/google/brotli/archive/refs/tags/v1.1.0.tar.gz",
+  "kind": "cmake",
+  "deps": [
+    "cmake"
+  ],
+  "flag": null,
+  "options": [
+    "-DBROTLI_DISABLE_TESTS=ON"
+  ],
+  "group": "Dependencies",
+  "subdir": "",
+  "default": false,
+  "sha256": "e720a6ca29428b803f4ad165371771f5398faba397edf6778837a18599ea13ff"
+}
