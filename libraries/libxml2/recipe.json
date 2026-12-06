@@ -1,0 +1,20 @@
+{
+  "id": "libxml2",
+  "name": "libxml2",
+  "version": "2.10.3",
+  "url": "https://download.gnome.org/sources/libxml2/2.10/libxml2-2.10.3.tar.xz",
+  "kind": "auto",
+  "deps": [
+    "zlib",
+    "xz",
+    "libiconv"
+  ],
+  "flag": "libxml2",
+  "options": [
+    "--without-python"
+  ],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "5d2cc3d78bec3dbe212a9d7fa629ada25a7da928af432c93060ff5c17ee28a9c"
+}

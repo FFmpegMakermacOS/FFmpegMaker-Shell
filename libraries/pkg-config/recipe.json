@@ -1,0 +1,16 @@
+{
+  "id": "pkg-config",
+  "name": "pkg-config",
+  "version": "0.29.2",
+  "url": "https://pkgconfig.freedesktop.org/releases/pkg-config-0.29.2.tar.gz",
+  "kind": "auto",
+  "deps": [],
+  "flag": null,
+  "options": [
+    "--with-internal-glib"
+  ],
+  "group": "Build tools",
+  "subdir": "",
+  "default": true,
+  "sha256": "6fc69c01688c9458a57eb9a1664c9aba372ccda420a02bf4429fe610e7e7d591"
+}

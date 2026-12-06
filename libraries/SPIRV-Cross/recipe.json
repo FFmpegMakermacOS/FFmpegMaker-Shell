@@ -1,0 +1,14 @@
+{
+  "id": "SPIRV-Cross",
+  "name": "SPIRV-Cross",
+  "version": "7918775748c5e2f5c40d9918ce68825035b5a1e1",
+  "url": "https://github.com/KhronosGroup/SPIRV-Cross/archive/7918775748c5e2f5c40d9918ce68825035b5a1e1.tar.gz",
+  "sha256": "6f18c0ec3e6b8b6ebbf98ed0f210fdb6d19f364c5dbd8556f48071ff4a081955",
+  "kind": "source",
+  "deps": [],
+  "options": [],
+  "group": "Dependencies",
+  "flag": null,
+  "subdir": "",
+  "default": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "SPIRV-Tools",
+  "name": "SPIRV-Tools",
+  "version": "783d7033613cedaa7147d0700b517abc5c32312d",
+  "url": "https://github.com/KhronosGroup/SPIRV-Tools/archive/783d7033613cedaa7147d0700b517abc5c32312d.tar.gz",
+  "sha256": "e5d933754fdbf3b85e9022a9f3593ade1770fe7d273d0fe81157092c248aa095",
+  "kind": "source",
+  "deps": [],
+  "options": [],
+  "group": "Dependencies",
+  "flag": null,
+  "subdir": "",
+  "default": false,
+  "requires_version3": "Apache-2.0 code linked into GPL-enabled FFmpeg"
+}

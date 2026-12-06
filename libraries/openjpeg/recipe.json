@@ -1,0 +1,18 @@
+{
+  "id": "openjpeg",
+  "name": "openjpeg",
+  "version": "2.5.0",
+  "url": "https://github.com/uclouvain/openjpeg/archive/refs/tags/v2.5.0.tar.gz",
+  "kind": "cmake",
+  "deps": [
+    "cmake"
+  ],
+  "flag": "libopenjpeg",
+  "options": [
+    "-DBUILD_CODEC=OFF"
+  ],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "0333806d6adecc6f7a91243b2b839ff4d2053823634d4f6ed7a59bc87409122a"
+}

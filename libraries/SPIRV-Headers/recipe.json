@@ -1,0 +1,14 @@
+{
+  "id": "SPIRV-Headers",
+  "name": "SPIRV-Headers",
+  "version": "bab63ff679c41eb75fc67dac76e1dc44426101e1",
+  "url": "https://github.com/KhronosGroup/SPIRV-Headers/archive/bab63ff679c41eb75fc67dac76e1dc44426101e1.tar.gz",
+  "sha256": "dc7294017073c50be0f880d637add583bfffe5b9f9ee1f5de6e04eae8509da1e",
+  "kind": "source",
+  "deps": [],
+  "options": [],
+  "group": "Dependencies",
+  "flag": null,
+  "subdir": "",
+  "default": false
+}

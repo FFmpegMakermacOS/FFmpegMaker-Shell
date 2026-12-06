@@ -1,0 +1,18 @@
+{
+  "id": "SDL2",
+  "name": "SDL2",
+  "version": "2.26.3",
+  "url": "https://github.com/libsdl-org/SDL/releases/download/release-2.26.3/SDL2-2.26.3.tar.gz",
+  "kind": "auto",
+  "deps": [],
+  "flag": null,
+  "options": [
+    "--enable-system-iconv=no",
+    "--without-x",
+    "--enable-hidapi"
+  ],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "c661205a553b7d252425f4b751ff13209e5e020b876bbfa1598494af61790057"
+}

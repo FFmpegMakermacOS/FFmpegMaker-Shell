@@ -1,0 +1,21 @@
+{
+  "id": "openapv",
+  "name": "openapv",
+  "version": "0.2.1.3",
+  "url": "https://github.com/AcademySoftwareFoundation/openapv/archive/refs/tags/v0.2.1.3.tar.gz",
+  "kind": "cmake",
+  "deps": [
+    "cmake"
+  ],
+  "flag": "liboapv",
+  "options": [
+    "-DOAPV_BUILD_SHARED_LIB=OFF",
+    "-DOAPV_BUILD_STATIC_LIB=ON",
+    "-DOAPV_BUILD_APPS=OFF",
+    "-DENABLE_TESTS=OFF"
+  ],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "cdb9fb65fc68ba06bf79e2dce8c837b0e03e7c2d721a49f6459586c149e447dd"
+}

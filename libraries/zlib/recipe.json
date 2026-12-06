@@ -1,0 +1,14 @@
+{
+  "id": "zlib",
+  "name": "zlib",
+  "version": "1.2.13",
+  "url": "https://zlib.net/fossils/zlib-1.2.13.tar.gz",
+  "kind": "zlib",
+  "deps": [],
+  "flag": "zlib",
+  "options": [],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "b3a24de97a8fdbc835b9833169501030b8977031bcb54b3b3ac13740f846ab30"
+}

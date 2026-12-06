@@ -1,0 +1,19 @@
+{
+  "id": "SVT-AV1",
+  "name": "SVT-AV1",
+  "version": "2.3.0",
+  "url": "https://gitlab.com/AOMediaCodec/SVT-AV1/-/archive/v2.3.0/SVT-AV1-v2.3.0.tar.gz",
+  "kind": "cmake",
+  "deps": [
+    "cmake"
+  ],
+  "flag": "libsvtav1",
+  "options": [
+    "-DBUILD_DEC=OFF",
+    "-DBUILD_APPS=OFF"
+  ],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "ebb0b484ef4a0dc281e94342a9f73ad458496f5d3457eca7465bec943910c6c3"
+}

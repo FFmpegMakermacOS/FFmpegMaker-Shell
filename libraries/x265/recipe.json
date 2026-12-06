@@ -1,0 +1,16 @@
+{
+  "id": "x265",
+  "name": "x265",
+  "version": "latest stable release",
+  "url": "",
+  "kind": "x265",
+  "deps": [
+    "cmake",
+    "nasm"
+  ],
+  "flag": "libx265",
+  "options": [],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true
+}

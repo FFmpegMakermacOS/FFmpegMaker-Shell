@@ -1,0 +1,18 @@
+{
+  "id": "libwebp",
+  "name": "libwebp",
+  "version": "1.3.0",
+  "url": "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.3.0.tar.gz",
+  "kind": "cmake",
+  "deps": [
+    "cmake"
+  ],
+  "flag": "libwebp",
+  "options": [
+    "-DWEBP_BUILD_EXTRAS=OFF"
+  ],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "64ac4614db292ae8c5aa26de0295bf1623dbb3985054cb656c55e67431def17c"
+}

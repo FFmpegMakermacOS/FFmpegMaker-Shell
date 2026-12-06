@@ -1,0 +1,18 @@
+{
+  "id": "vvenc",
+  "name": "vvenc",
+  "version": "1.13.1",
+  "url": "https://github.com/fraunhoferhhi/vvenc/archive/refs/tags/v1.13.1.tar.gz",
+  "kind": "cmake",
+  "deps": [
+    "cmake"
+  ],
+  "flag": "libvvenc",
+  "options": [
+    "-DVVENC_ENABLE_LINK_TIME_OPT=OFF"
+  ],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "9d0d88319b9c200ebf428471a3f042ea7dcd868e8be096c66e19120a671a0bc8"
+}

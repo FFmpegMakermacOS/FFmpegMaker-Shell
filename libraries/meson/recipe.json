@@ -1,0 +1,16 @@
+{
+  "id": "meson",
+  "name": "meson",
+  "version": "1.7.0",
+  "url": "https://github.com/mesonbuild/meson/releases/download/1.7.0/meson-1.7.0.tar.gz",
+  "kind": "meson-tool",
+  "deps": [
+    "ninja"
+  ],
+  "flag": null,
+  "options": [],
+  "group": "Build tools",
+  "subdir": "",
+  "default": true,
+  "sha256": "08efbe84803eed07f863b05092d653a9d348f7038761d900412fddf56deb0284"
+}

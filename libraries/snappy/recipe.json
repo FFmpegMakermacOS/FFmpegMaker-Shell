@@ -1,0 +1,19 @@
+{
+  "id": "snappy",
+  "name": "snappy",
+  "version": "1.1.9",
+  "url": "https://github.com/google/snappy/archive/refs/tags/1.1.9.tar.gz",
+  "kind": "cmake",
+  "deps": [
+    "cmake"
+  ],
+  "flag": "libsnappy",
+  "options": [
+    "-DSNAPPY_BUILD_BENCHMARKS=OFF",
+    "-DSNAPPY_BUILD_TESTS=OFF"
+  ],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "75c1fbb3d618dd3a0483bff0e26d0a92b495bbe5059c8b4f1c962b478b6e06e7"
+}

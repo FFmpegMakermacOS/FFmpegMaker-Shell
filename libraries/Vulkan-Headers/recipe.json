@@ -1,0 +1,14 @@
+{
+  "id": "Vulkan-Headers",
+  "name": "Vulkan-Headers",
+  "version": "e2e53a724677f6eba8ff0ce1ccb64ee321785cbd",
+  "url": "https://github.com/KhronosGroup/Vulkan-Headers/archive/e2e53a724677f6eba8ff0ce1ccb64ee321785cbd.tar.gz",
+  "sha256": "f444cab085066a0d0c4a56a6e942f3b5cce66bde190397d9a34bd16d74365ff9",
+  "kind": "source",
+  "deps": [],
+  "options": [],
+  "group": "Dependencies",
+  "flag": null,
+  "subdir": "",
+  "default": false
+}

@@ -1,0 +1,21 @@
+{
+  "id": "MoltenVK",
+  "name": "MoltenVK",
+  "version": "1.3.0",
+  "url": "https://github.com/KhronosGroup/MoltenVK/archive/refs/tags/v1.3.0.tar.gz",
+  "sha256": "9476033d49ef02776ebab288fffae3e28fd627a3e29b7ae5975a1e1c785bf912",
+  "kind": "moltenvk",
+  "deps": [
+    "cereal",
+    "SPIRV-Cross",
+    "SPIRV-Headers",
+    "SPIRV-Tools",
+    "Vulkan-Headers"
+  ],
+  "options": [],
+  "group": "Dependencies",
+  "flag": null,
+  "subdir": "",
+  "default": false,
+  "requires_version3": "Apache-2.0 code linked into GPL-enabled FFmpeg"
+}

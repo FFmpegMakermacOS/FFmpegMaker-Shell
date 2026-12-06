@@ -1,0 +1,14 @@
+{
+  "id": "m4",
+  "name": "m4",
+  "version": "1.4.19",
+  "url": "https://ftp.gnu.org/gnu/m4/m4-1.4.19.tar.xz",
+  "kind": "auto",
+  "deps": [],
+  "flag": null,
+  "options": [],
+  "group": "Build tools",
+  "subdir": "",
+  "default": true,
+  "sha256": "63aede5c6d33b6d9b13511cd0be2cac046f2e70fd0a07aa9573a04a82783af96"
+}

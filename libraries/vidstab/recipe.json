@@ -1,0 +1,18 @@
+{
+  "id": "vidstab",
+  "name": "vidstab",
+  "version": "1.1.1",
+  "url": "https://github.com/georgmartius/vid.stab/archive/refs/tags/v1.1.1.tar.gz",
+  "kind": "cmake",
+  "deps": [
+    "cmake"
+  ],
+  "flag": "libvidstab",
+  "options": [
+    "-DUSE_OMP=OFF"
+  ],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "9001b6df73933555e56deac19a0f225aae152abbc0e97dc70034814a1943f3d4"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "xz",
+  "name": "xz",
+  "version": "5.6.4",
+  "url": "https://github.com/tukaani-project/xz/releases/download/v5.6.4/xz-5.6.4.tar.xz",
+  "kind": "auto",
+  "deps": [],
+  "flag": "lzma",
+  "options": [
+    "--disable-doc",
+    "--disable-scripts"
+  ],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "829ccfe79d769748f7557e7a4429a64d06858e27e1e362e25d01ab7b931d9c95"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "opus",
+  "name": "opus",
+  "version": "1.3.1",
+  "url": "https://downloads.xiph.org/releases/opus/opus-1.3.1.tar.gz",
+  "kind": "auto",
+  "deps": [],
+  "flag": "libopus",
+  "options": [],
+  "group": "Libraries",
+  "subdir": "",
+  "default": true,
+  "sha256": "65b58e1e25b2a114157014736a3d9dfeaad8d41be1c8179866f144a2fb44ff9d"
+}
