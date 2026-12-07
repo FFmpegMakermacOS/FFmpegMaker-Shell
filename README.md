@@ -16,8 +16,6 @@ The script does not install Homebrew, Rosetta, SDKs or developer tools. It leave
 
 Getting started
 
-Download or clone the whole project. Keep `src/` and `libraries/` beside `ffmpeg-maker.sh`. Run it with `sh` so there is no need to make it executable.
-
 ```sh
 sh ffmpeg-maker.sh --help
 sh ffmpeg-maker.sh --list-libs
