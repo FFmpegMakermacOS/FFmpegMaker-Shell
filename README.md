@@ -21,12 +21,12 @@ sh ffmpeg-maker.sh --help
 sh ffmpeg-maker.sh --list-libs
 ```
 
-To build for Apple Silicon with just x264, x265 and libsoxr:
+To build for Apple Silicon with just x264 and libsoxr:
 
 ```sh
 sh ffmpeg-maker.sh \
   --arch arm64 \
-  --libs x264,x265,libsoxr \
+  --libs x264,libsoxr \
   --no-ffplay \
   --extra-version 'my custom build'
 ```
